@@ -1,0 +1,101 @@
+{
+  "q1_markets": {
+    "period1_total": 399406,
+    "period2_total": 757909,
+    "total_growth_pct": 89.8,
+    "top_gainers": [
+      {
+        "Country": "USA",
+        "Period1": 71128.0,
+        "Period2": 160296.0,
+        "Change": 89168.0
+      },
+      {
+        "Country": "Germany",
+        "Period1": 60473.0,
+        "Period2": 139214.0,
+        "Change": 78741.0
+      },
+      {
+        "Country": "Brazil",
+        "Period1": 33109.0,
+        "Period2": 70431.0,
+        "Change": 37322.0
+      },
+      {
+        "Country": "Sweden",
+        "Period1": 8637.0,
+        "Period2": 36098.0,
+        "Change": 27461.0
+      },
+      {
+        "Country": "Austria",
+        "Period1": 45575.0,
+        "Period2": 72481.0,
+        "Change": 26906.0
+      }
+    ],
+    "decliners": [
+      {
+        "Country": "Mexico",
+        "Period1": 11652.0,
+        "Period2": 6408.0,
+        "Change": -5244.0
+      },
+      {
+        "Country": "Denmark",
+        "Period1": 16659.0,
+        "Period2": 14935.0,
+        "Change": -1724.0
+      },
+      {
+        "Country": "Finland",
+        "Period1": 7688.0,
+        "Period2": 6627.0,
+        "Change": -1060.0
+      }
+    ],
+    "top3_share_of_growth_pct": 57.2
+  },
+  "q2_concentration": {
+    "n_customers": 89,
+    "total_revenue": 1265793,
+    "top20pct_count": 18,
+    "top20pct_share": 60.1,
+    "top10_share": 45.0,
+    "top3": [
+      {
+        "CompanyName": "QUICK-Stop",
+        "Country": "Germany",
+        "Share": 8.7
+      },
+      {
+        "CompanyName": "Ernst Handel",
+        "Country": "Austria",
+        "Share": 8.3
+      },
+      {
+        "CompanyName": "Save-a-lot Markets",
+        "Country": "USA",
+        "Share": 8.2
+      }
+    ],
+    "bottom_half_share": 12.1
+  },
+  "q3_discounts": {
+    "avg_qty_no_discount": 21.7,
+    "avg_qty_any_discount": 27.4,
+    "avg_qty_by_level": {
+      "0.0": 21.7,
+      "0.05": 28.0,
+      "0.1": 25.2,
+      "0.15": 28.4,
+      "0.2": 27.0,
+      "0.25": 28.2
+    },
+    "share_lines_discounted_pct": 38.9,
+    "total_discount_given": 88666,
+    "discount_pct_of_gross": 6.5,
+    "nonstandard_lines_excluded": 8
+  }
+}

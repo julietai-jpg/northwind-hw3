@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northwind Traders: Three Questions for the Manager</title>
+<style>
+  :root { --ink:#191919; --muted:#5f5f5f; --line:#e4e4e4; --accent:#257de0; --bg:#fafaf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:48px 24px 80px; }
+  header p.lede { font-size:18px; color:var(--muted); }
+  h1 { font-size:32px; line-height:1.2; margin:0 0 12px; }
+  h2 { font-size:23px; line-height:1.3; margin:0 0 16px; }
+  h3 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:22px 0 4px; }
+  section.q { background:#fff; border:1px solid var(--line); border-radius:10px; padding:28px 30px; margin:32px 0; }
+  .num { color:var(--accent); font-weight:600; font-size:14px; }
+  img { width:100%; height:auto; border:1px solid var(--line); border-radius:6px; margin:12px 0 4px; background:#fff; }
+  table { border-collapse:collapse; width:100%; font-size:14px; margin:12px 0; }
+  th, td { text-align:right; padding:6px 10px; border-bottom:1px solid var(--line); }
+  th:first-child, td:first-child { text-align:left; }
+  th { color:var(--muted); font-weight:600; }
+  .finding { background:#f1f6fd; border-left:3px solid var(--accent); padding:10px 14px; border-radius:4px; }
+  .summary li { margin:6px 0; }
+  footer { color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:20px; }
+  code { font-size:13px; background:#f0f0ee; padding:1px 4px; border-radius:3px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Northwind Traders: Where to Focus Sales, Account Management, and Pricing</h1>
+  <p class="lede">An analysis of 830 orders (2,155 order lines) from 89 customers in 21 countries,
+  July 1996 to May 1998, for a manager getting to know the business.</p>
+  <h3>Summary</h3>
+  <ul class="summary">
+    <li><b>Growth is concentrated.</b> Revenue nearly doubled (+90%) between matched periods, and the USA, Germany, and Brazil drove 57% of that increase. Mexico, Denmark, and Finland declined.</li>
+    <li><b>Customer risk is concentrated.</b> The top 18 customers (20%) generate 60% of revenue, and the top 3 alone generate 25%.</li>
+    <li><b>Deep discounts look wasteful.</b> Discounted lines are about 6 units larger, but 20–25% discounts buy no more volume than 5%, and those two tiers account for 62% of all discount dollars.</li>
+  </ul>
+</header>
+
+<!-- Q1 -->
+<section class="q">
+  <div class="num">Question 1</div>
+  <h2>Which country markets are growing or declining, and where should sales attention go?</h2>
+
+  <h3>Why it matters</h3>
+  <p>Sales time and marketing budget are limited. Knowing which markets are driving growth, and which are slipping, tells the manager where to invest and where to investigate.</p>
+
+  <h3>Approach</h3>
+  <p>I computed net revenue (unit price × quantity × (1 − discount)) for each order line. Because the data starts in July 1996 and ends in early May 1998, I compared two <b>matched 10-month periods covering the same calendar months</b>: Jul 1996–Apr 1997 vs. Jul 1997–Apr 1998. This removes seasonal effects and the partial final month.</p>
+
+  <img src="figures/q1_monthly_revenue.png" alt="Line chart of monthly net revenue rising from about $27K in July 1996 to about $123K in April 1998">
+  <img src="figures/q1_country_growth.png" alt="Horizontal bar chart of change in net revenue by country; USA and Germany grew most, Mexico, Denmark and Finland declined">
+
+  <table>
+    <tr><th>Country</th><th>Jul 96–Apr 97</th><th>Jul 97–Apr 98</th><th>Change</th></tr>
+    <tr><td>USA</td><td>$71,128</td><td>$160,296</td><td>+$89,168</td></tr>
+    <tr><td>Germany</td><td>$60,473</td><td>$139,214</td><td>+$78,741</td></tr>
+    <tr><td>Brazil</td><td>$33,109</td><td>$70,431</td><td>+$37,322</td></tr>
+    <tr><td>Mexico</td><td>$11,652</td><td>$6,408</td><td>−$5,244 (−45%)</td></tr>
+    <tr><td>Denmark</td><td>$16,659</td><td>$14,935</td><td>−$1,724</td></tr>
+    <tr><td>Finland</td><td>$7,688</td><td>$6,627</td><td>−$1,060</td></tr>
+    <tr><td><b>All countries</b></td><td><b>$399,406</b></td><td><b>$757,909</b></td><td><b>+$358,503 (+90%)</b></td></tr>
+  </table>
+
+  <h3>Main finding</h3>
+  <p class="finding">Revenue grew in 17 of 21 countries (Portugal was flat), but the <b>USA, Germany, and Brazil account for 57% of the total increase</b>. Three markets shrank: Denmark (−10%), Finland (−14%), and especially Mexico, where revenue fell by almost half (−45%).</p>
+
+  <h3>Business implication</h3>
+  <p>Protect and expand the USA, Germany, and Brazil with dedicated account coverage, since most growth comes from there. Mexico needs a quick diagnosis (lost customers, or smaller orders?) before deciding whether to win it back or deprioritize it. Sweden (+$27K, more than quadrupled) is a smaller market worth watching as an emerging opportunity.</p>
+</section>
+
+<!-- Q2 -->
+<section class="q">
+  <div class="num">Question 2</div>
+  <h2>How dependent is Northwind on a small number of customers?</h2>
+
+  <h3>Why it matters</h3>
+  <p>If a few customers produce most of the revenue, losing one of them is a serious risk. It also shows where key-account management pays off.</p>
+
+  <h3>Approach</h3>
+  <p>I totaled net revenue for each of the 89 customers who placed orders, ranked them from largest to smallest, and plotted the cumulative share of revenue (a Pareto curve). The dashed line shows what equal spending by every customer would look like.</p>
+
+  <img src="figures/q2_customer_pareto.png" alt="Pareto curve: top 20 percent of customers account for 60 percent of revenue">
+
+  <table>
+    <tr><th>Customer group</th><th>Customers</th><th>Share of revenue</th></tr>
+    <tr><td>Top 3 (QUICK-Stop, Ernst Handel, Save-a-lot Markets)</td><td>3</td><td>25.2%</td></tr>
+    <tr><td>Top 10</td><td>10</td><td>45.0%</td></tr>
+    <tr><td>Top 20%</td><td>18</td><td>60.1%</td></tr>
+    <tr><td>Bottom half</td><td>45</td><td>12.1%</td></tr>
+  </table>
+
+  <h3>Main finding</h3>
+  <p class="finding">Revenue is highly concentrated: <b>18 customers generate 60% of revenue</b>, and the top three (in Germany, Austria, and the USA) each provide over 8%. The bottom 45 customers together provide only 12%.</p>
+
+  <h3>Business implication</h3>
+  <p>Assign named account managers and regular check-ins to the top 18 customers. Losing a single top-3 account would cost roughly 8% of revenue. For the long tail, use lower-cost service (standard terms, online ordering) and test whether some of these customers can be grown. This links to Question 1: the top customers sit in the fastest-growing markets, so market risk and customer risk overlap.</p>
+</section>
+
+<!-- Q3 -->
+<section class="q">
+  <div class="num">Question 3</div>
+  <h2>Do discounts lead to larger orders, and are deep discounts worth their cost?</h2>
+
+  <h3>Why it matters</h3>
+  <p>Discounts directly reduce margin. If deeper discounts do not bring in proportionally more volume, the company is giving money away.</p>
+
+  <h3>Approach</h3>
+  <p>I grouped order lines by discount level (0%, 5%, 10%, 15%, 20%, 25%) and compared the average quantity per line and the total dollars discounted at each level. Eight lines with non-standard discounts (1–6%) were excluded from the chart. All dollar figures are net of discount.</p>
+
+  <img src="figures/q3_discount_quantity.png" alt="Bar chart of average quantity by discount level: 21.7 units at 0 percent, 25 to 28 units at every discount level">
+
+  <table>
+    <tr><th>Discount</th><th>Order lines</th><th>Avg. quantity</th><th>Median quantity</th><th>Discount given</th></tr>
+    <tr><td>0%</td><td>1,317</td><td>21.7</td><td>18</td><td>$0</td></tr>
+    <tr><td>5%</td><td>185</td><td>28.0</td><td>20</td><td>$7,769</td></tr>
+    <tr><td>10%</td><td>173</td><td>25.2</td><td>20</td><td>$10,167</td></tr>
+    <tr><td>15%</td><td>157</td><td>28.4</td><td>21</td><td>$15,442</td></tr>
+    <tr><td>20%</td><td>161</td><td>27.0</td><td>21</td><td>$22,295</td></tr>
+    <tr><td>25%</td><td>154</td><td>28.2</td><td>25</td><td>$32,980</td></tr>
+  </table>
+
+  <h3>Main finding</h3>
+  <p class="finding">Discounted lines average <b>27.4 units vs. 21.7</b> without a discount, but quantity is <b>flat from 5% to 25%</b>. The 25% tier costs over four times as much as the 5% tier ($33.0K vs. $7.8K) for about the same order size. Overall, discounts cost $88.7K, or 6.5% of gross sales.</p>
+
+  <h3>Business implication</h3>
+  <p>Consider capping standard discounts at 5–10% and requiring approval for anything deeper. The 20% and 25% tiers alone cost $55K. A caution: this is an association, not proof of cause, since sales reps may simply give bigger discounts to customers who already buy more. A small pricing test (randomly offering 5% vs. 15% to similar customers) would confirm the effect before a policy change.</p>
+</section>
+
+<footer>
+  <p><b>Data and method notes.</b> Source: the course Northwind workbook (<code>Orders</code>, <code>Orders Details</code>, <code>Customers</code> sheets). Revenue is order-line net revenue; freight is excluded. 21 orders had not shipped yet but are counted as revenue because they were booked. Product-sheet columns added in earlier assignments (<code>Cheap</code>, <code>NewPrice</code>) were not used.</p>
+  <p><b>Reproduce:</b> all numbers, figures, and tables come from <code>analysis.py</code> in the GitHub repository: <a href="#">[repository link]</a>.</p>
+</footer>
+
+</main>
+</body>
+</html>
