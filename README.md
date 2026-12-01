@@ -1,4 +1,4 @@
-# Northwind Business Analysis (15.561 HW 3)
+# Northwind Business Analysis
 
 Python analysis of the Northwind database that answers three business questions:
 
@@ -6,7 +6,7 @@ Python analysis of the Northwind database that answers three business questions:
 2. **Customer concentration:** How dependent is Northwind on a few customers?
 3. **Discounts:** Do discounts lead to larger orders, and are deep discounts worth it?
 
-Webpage: `docs/index.html` (published with GitHub Pages: **[add your Pages URL]**)
+Webpage: `docs/index.html` (published with GitHub Pages: **[https://julietai-jpg.github.io/northwind-hw3/]**)
 
 ## Repository layout
 
